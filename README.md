@@ -33,7 +33,7 @@ Use the iframe alone, with a fixed height, and make sure the frame can scroll. D
         style="width:100%; height:4300px; border:0;"></iframe>
 ```
 
-Since November 26, 2026, the dashboard is one page: a "New this week" box, "Where the bills stand," a **Choose Local Government Types** list and the bill table, which shows 25 bills per page. At desktop widths, 4,300 px fits the whole page. Readers can pick 10, 25, 50 or 100 bills per page, and longer lists and phone screens scroll inside the frame. When the dashboard is embedded, it also shows an **Open the full tracker in a new tab** link at the top, so readers can always reach the whole page.
+Since November 26, 2026, the dashboard is one page: a "Bills filed in the last 7 days" box, "Where the bills stand," a **Choose Local Government Types** list and the bill table, which shows 25 bills per page. At desktop widths, 4,300 px fits the whole page. Readers can pick 10, 25, 50 or 100 bills per page, and longer lists and phone screens scroll inside the frame. When the dashboard is embedded, it also shows an **Open the full tracker in a new tab** link at the top, so readers can always reach the whole page.
 
 Approximate heights, with 25 bills per page:
 
